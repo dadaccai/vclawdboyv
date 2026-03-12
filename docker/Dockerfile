@@ -1,4 +1,4 @@
-FROM node:22@sha256:37ff334612f77d8f999c10af8797727b731629c26f2e83caa6af390998bdc49c
+FROM node:25@sha256:2e45682ea560ac050cca0fd1ff5e82457a717a98e95e30bbf93306833a31332c
 
 # Configure default locale (important for chrome-headless-shell).
 ENV LANG=en_US.UTF-8 
