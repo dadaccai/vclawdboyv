@@ -128,10 +128,10 @@
   "dependencies": {
     "@puppeteer/browsers": "2.10.6",
     "chromium-bidi": "7.2.0",
-    "cosmiconfig": "^9.0.0",
+    "cosmiconfig": "^9.0.1",
     "devtools-protocol": "0.0.1475386",
     "puppeteer-core": "24.15.0",
-    "typed-query-selector": "^2.12.0"
+    "typed-query-selector": "^2.12.2"
   },
   "devDependencies": {
     "@types/node": "^18.17.15"
